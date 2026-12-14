@@ -1,0 +1,82 @@
+:root {
+  /* Deep Observatory Night-Sky Palette */
+  --bg-canvas: #06080e;
+  --bg-elevated: #0b101b;
+  --bg-surface: #111827;
+  --bg-surface-hover: #161f31;
+  --bg-glass: rgba(11, 16, 27, 0.88);
+  --bg-code: #080c15;
+
+  /* Starlight Ink */
+  --ink: #eff3fa;
+  --ink-secondary: #b7c2d6;
+  --ink-muted: #8492ab;
+  --ink-faint: #61708a;
+
+  /* Hairline Optical Borders */
+  --border: rgba(210, 224, 248, 0.11);
+  --border-strong: rgba(210, 224, 248, 0.21);
+  --border-subtle: rgba(210, 224, 248, 0.06);
+
+  /* Precision Optical Brass (Tube, Static Ornaments & Guide Lines) */
+  --brass: #d8b376;
+  --brass-hover: #e6c995;
+  --brass-ink: #070a11;
+  --brass-soft: rgba(216, 179, 118, 0.11);
+  --brass-border: rgba(216, 179, 118, 0.34);
+
+  /* Optical Rouge (#A63D2F — Iron Oxide Figuring Action Accent) */
+  --color-optical-rouge: #a63d2f;
+  --color-optical-rouge-hover: #bd493a;
+  --color-optical-rouge-bright: #d45b4a;
+  --color-optical-rouge-text: #e68677;
+  --color-optical-rouge-ink: #fdf6f4;
+  --color-optical-rouge-soft: rgba(166, 61, 47, 0.15);
+  --color-optical-rouge-soft-strong: rgba(166, 61, 47, 0.25);
+  --color-optical-rouge-border: rgba(212, 91, 74, 0.56);
+
+  /* Celestial Reticle Blue (Secondary Focus & Allowed Contract Tag) */
+  --reticle: #79a8ff;
+  --reticle-hover: #9bc0ff;
+  --reticle-soft: rgba(121, 168, 255, 0.11);
+  --reticle-soft-strong: rgba(121, 168, 255, 0.19);
+  --reticle-border: rgba(121, 168, 255, 0.42);
+
+  /* Warm Ochre (AST-Locked & Refused Nodes) */
+  --locked: #d99b52;
+  --locked-soft: rgba(217, 155, 82, 0.11);
+  --locked-border: rgba(217, 155, 82, 0.36);
+
+  /* Semantic Status & Null Test Diff */
+  --diff-add-bg: rgba(52, 168, 114, 0.14);
+  --diff-add-gutter: rgba(52, 168, 114, 0.26);
+  --diff-add-ink: #7ee3b3;
+  --diff-del-bg: rgba(166, 61, 47, 0.2);
+  --diff-del-gutter: rgba(166, 61, 47, 0.36);
+  --diff-del-ink: #f3a195;
+
+  --status-ok: #72dba9;
+  --status-ok-bg: rgba(52, 168, 114, 0.14);
+  --status-ok-border: rgba(114, 219, 169, 0.32);
+  --status-err: #f59898;
+  --status-err-bg: rgba(166, 61, 47, 0.22);
+  --status-err-border: rgba(212, 91, 74, 0.45);
+
+  /* Typography */
+  --font-display: 'Instrument Serif', 'Newsreader', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+  --font-serif: 'Newsreader', 'Noto Serif SC', 'Songti SC', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Geometry & Optical Depth */
+  --radius-sm: 5px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-instrument: 0 1px 0 rgba(239, 243, 250, 0.04) inset, 0 22px 54px rgba(0, 0, 0, 0.52);
+  --shadow-dock: 0 12px 42px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(210, 224, 248, 0.12);
+
+  /* Layout */
+  --container-max: 1180px;
+  --container-demo: 1300px;
+  --header-height: 64px;
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "siteId": "selfhost-demo",
+  "siteName": "Self-Host Demo",
+  "productionOrigin": "https://example.com",
+  "defaultBranch": "main",
+  "ledgerPath": ".figuring/ledger.json",
+  "branding": {
+    "studioName": "Figuring",
+    "hideFiguringBadge": false
+  },
+  "editor": {
+    "routePath": "/owner"
+  },
+  "sources": [
+    {
+      "kind": "ts-object-copy",
+      "filePath": "src/data/siteCopy.ts",
+      "exportNames": [
+        "SITE_COPY"
+      ],
+      "stripExportName": true,
+      "defaultRoute": "/"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "@figuring/engine",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "description": "Deterministic AST & zero-refactor wild Next.js/Astro copy patch engine, ledger firewall, and offline Ed25519 verifier.",
+  "homepage": "https://figuring.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Monsc/figuring.git",
+    "directory": "packages/engine"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./edge": {
+      "types": "./dist/edge.d.ts",
+      "default": "./dist/edge.js"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8"
+  }
+}

@@ -1,0 +1,35 @@
+# Figuring Dual-License Notice
+
+Figuring is licensed under a clean **Dual-License** model so the AI copy firewall
+and AST engine stay unconditionally open while funding sustainable maintenance of
+the self-hosted visual edge editor.
+
+## 1. MIT License (Permissive Open Source)
+The following directories and packages are licensed under the **MIT License**
+(full text in `LICENSES/MIT.txt`):
+
+- `packages/engine/` (`@figuring/engine`) — Deterministic AST patch engine, wild
+  Next.js App Router & Astro scanner/patcher, `.figuring/ledger.json` AI firewall,
+  and offline Ed25519 license verifier.
+- `packages/cli/` (`figuring`) — Standalone CLI (`init`, `selfhost`, `scan`, `lock`,
+  `unlock`, `patch`, `check`, `guard`, `license verify`).
+- `examples/` — Wild Astro and Next.js App Router example projects.
+
+## 2. GNU AGPL-3.0 OR Commercial License
+The following directories and packages are dual-licensed under the **GNU Affero
+General Public License v3.0** (full text in `LICENSES/AGPL-3.0.txt`) **or** a
+paid **Figuring Commercial License** (terms in `LICENSE-COMMERCIAL.md`):
+
+- `packages/edge-editor/` (`@figuring/edge-editor`) — Self-hosted Cloudflare
+  Worker + D1 visual editing control plane and in-place editor UI.
+- `templates/cloudflare-self-host/` — Cloudflare deployment templates.
+
+### What this means in practice
+- **Free under AGPL-3.0**: You may audit every line, self-host on your own
+  Cloudflare Free Tier + D1, and use the in-place editor with the subtle
+  `Figured with Figuring` attribution badge inside `/owner`, subject to AGPL-3.0.
+- **Commercial License (Site Pass / Studio License)**: Agencies, freelancers,
+  and teams handing off white-label client sites (`client.com/owner`, badge
+  removed, custom studio branding, client edit-scope locks) or requiring an
+  exemption from AGPL-3.0 obligations may purchase an offline-verifiable Ed25519
+  Commercial License at https://figuring.dev/pricing.

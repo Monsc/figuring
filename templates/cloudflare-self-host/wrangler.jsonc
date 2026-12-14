@@ -1,0 +1,35 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "figuring-self-host",
+  "main": "./worker/index.ts",
+  "minify": true,
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/figuring/*"]
+  },
+  "vars": {
+    "FIGURING_SITE_ID": "selfhost-demo",
+    "FIGURING_PRODUCTION_ORIGIN": "https://example.com",
+    "FIGURING_GITHUB_REPO": "YOUR_GITHUB_USER/YOUR_REPO",
+    "FIGURING_GITHUB_BRANCH": "main",
+    "FIGURING_DEPLOY_WORKFLOW": "deploy-figuring.yml"
+  },
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "example.com",
+      "custom_domain": true
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "figuring-state",
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "migrations_dir": "./migrations"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "figuring-oss",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://figuring.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Monsc/figuring.git"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "npm run build --workspace=@figuring/engine && npm run build --workspace=figuring && npm run build --workspace=@figuring/edge-editor",
+    "typecheck": "npm run typecheck --workspace=@figuring/engine && npm run typecheck --workspace=@figuring/edge-editor",
+    "test:engine": "npm test --workspace=@figuring/engine",
+    "test:edge-editor": "npm test --workspace=@figuring/edge-editor",
+    "deploy:dry-run": "npm run deploy:dry-run --workspace=@figuring/edge-editor",
+    "test": "npm run build && npm run test:engine && npm run test:edge-editor"
+  }
+}

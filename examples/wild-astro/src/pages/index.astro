@@ -1,0 +1,55 @@
+---
+const year = new Date().getFullYear();
+const clientCount = 42;
+const isAvailable = true;
+const ctaUrl = '/book';
+const services = [
+  { title: 'Brand Systems', desc: 'Visual identity and optical typography.' },
+  { title: 'Static Architecture', desc: 'Zero-bloat edge delivery on Cloudflare.' },
+];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Northstar Optics — Independent Design Studio</title>
+  </head>
+  <body class="bg-slate-950 text-slate-100">
+    <!-- Primary hero written by an AI coding agent -->
+    <main class="mx-auto max-w-4xl px-6 py-20">
+      <p class="text-xs uppercase tracking-widest text-amber-300">Portland Optical Workshop</p>
+      <h1 class="mt-4 text-5xl font-serif">Hand-finished websites that stay fast forever.</h1>
+      <p class="mt-6 text-lg text-slate-300">
+        We build clean static sites with Astro and hand them straight to your team without WordPress bloat.
+      </p>
+
+      <div class="mt-8 flex items-center gap-4">
+        <a href="/contact" class="rounded bg-red-700 px-5 py-3 text-white">Start a project</a>
+        <a href='/work' class='rounded border px-5 py-3'>View selected work</a>
+        <a href={ctaUrl} class="underline">Dynamic booking link</a>
+      </div>
+
+      <figure class="mt-12">
+        <img src="/images/observatory-dome.webp" alt="Brass telescope dome at dusk" class="rounded-lg" />
+        <figcaption class="mt-2 text-sm text-slate-400">Mirror chamber calibration log</figcaption>
+      </figure>
+
+      <!-- Dynamic expressions & entities that MUST be skipped cleanly -->
+      <section class="mt-16 border-t border-slate-800 pt-10">
+        <h2>{`${clientCount} client sites shipped`}</h2>
+        <p>{isAvailable ? 'Booking Q2 sprints' : 'Waitlist only'}</p>
+        <p>Built for studios &amp; founders</p>
+        <ul>
+          {services.map((item) => (
+            <li>{item.title}</li>
+          ))}
+        </ul>
+      </section>
+
+      <footer class="mt-20 text-xs text-slate-500">
+        <span>{year}</span>
+        <span>All rights reserved by Northstar Optics.</span>
+      </footer>
+    </main>
+  </body>
+</html>

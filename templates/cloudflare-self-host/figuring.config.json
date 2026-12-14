@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "siteId": "client-site",
+  "siteName": "Client Site",
+  "productionOrigin": "https://example.com",
+  "defaultBranch": "main",
+  "ledgerPath": ".figuring/ledger.json",
+  "branding": {
+    "studioName": "Figuring",
+    "hideFiguringBadge": false
+  },
+  "editor": {
+    "routePath": "/owner",
+    "allowedIds": [],
+    "lockedPaths": [
+      "/privacy",
+      "/terms"
+    ]
+  },
+  "sources": [
+    {
+      "kind": "wild-astro",
+      "filePath": "src/pages/index.astro",
+      "defaultRoute": "/"
+    }
+  ]
+}

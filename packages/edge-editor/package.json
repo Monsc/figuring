@@ -1,0 +1,39 @@
+{
+  "name": "@figuring/edge-editor",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "license": "AGPL-3.0-only OR LicenseRef-Figuring-Commercial",
+  "description": "Self-hosted Cloudflare Worker + D1 visual copy refinement control plane and in-place editor UI.",
+  "homepage": "https://figuring.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Monsc/figuring.git",
+    "directory": "packages/edge-editor"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit && tsc -p worker/tsconfig.json --noEmit",
+    "build": "tsc --noEmit && tsc -p worker/tsconfig.json --noEmit && vite build",
+    "test": "tsx --test test/worker.test.ts",
+    "deploy:dry-run": "wrangler deploy --dry-run"
+  },
+  "dependencies": {
+    "@figuring/engine": "*",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "tsx": "^4.23.16",
+    "typescript": "5.9.3",
+    "vite": "^6.4.6",
+    "wrangler": "^4.173.1"
+  }
+}

@@ -1,0 +1,12 @@
+---
+export interface Props {
+  badge?: string;
+}
+const { badge = 'New' } = Astro.props;
+---
+<section class="rounded-xl border border-slate-800 p-8">
+  <span class="badge">{badge}</span>
+  <h2 class="text-2xl font-medium">Zero CMS databases to patch at midnight.</h2>
+  <p class="mt-3 text-slate-300">Your copy stays in plain Git commits forever.</p>
+  <a href="/pricing" class="mt-4 inline-block text-amber-300">Compare plans</a>
+</section>

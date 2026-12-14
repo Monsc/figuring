@@ -1,0 +1,55 @@
+{
+  "name": "figuring",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "description": "AI anti-overwrite copy firewall (.figuring/ledger.json), self-host scaffolder, and deterministic AST refinement CLI for Next.js App Router & Astro.",
+  "homepage": "https://figuring.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Monsc/figuring.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/Monsc/figuring/issues"
+  },
+  "keywords": [
+    "figuring",
+    "ai-guardrails",
+    "claude-code",
+    "cursor",
+    "nextjs",
+    "astro",
+    "ast",
+    "copy-ledger",
+    "cli"
+  ],
+  "bin": {
+    "figuring": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./edge": {
+      "types": "./dist/edge.d.ts",
+      "default": "./dist/edge.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && chmod +x dist/cli.js"
+  },
+  "dependencies": {
+    "typescript": "5.9.3"
+  }
+}
